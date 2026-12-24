@@ -1,6 +1,6 @@
 # Úvod — Komentár k vyhláške Ministerstva dopravy, pôšt a telekomunikácií Slovenskej republiky č. 205/2010 Z. z. o určených technických zariadeniach a určených činnostiach a činnostiach na určených technických zariadeniach
 
-> **Téma:** Vyhláška č. 205/2010 Z. z. je technickým a personálnym štandardom bezpečnosti zariadení používaných v prevádzke dráh. Zákon o dráhach zavádza pojmy určené technické zariadenie a určená činnosť a zveruje dohľad bezpečnostnému orgánu; vyhláška určuje, ktoré zariadenia sa za určené považujú, akú dokumentáciu musia mať, ako a kedy sa overuje ich spôsobilosť, kto na nich smie pracovať a kto smie posudzovať, skúšať a vzdelávať.
+> **Téma:** Vyhláška č. 205/2010 Z. z. je technickým a personálnym štandardom bezpečnosti zariadení používaných v prevádzke dráh. Zákon o dráhach pracuje s pojmami určené technické zariadenie a určená činnosť a s bezpečnostným orgánom; vyhláška určuje, ktoré zariadenia sa za určené považujú, akú dokumentáciu musia mať, ako a kedy sa overuje ich spôsobilosť, kto na nich smie pracovať a kto smie posudzovať, skúšať a vzdelávať.
 
 ## O tomto komentári
 
